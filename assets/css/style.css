@@ -1,0 +1,157 @@
+
+body {
+  font-family: Arial, sans-serif;
+  background: #eee;
+  margin: 0;
+  padding: 40px 0;
+  display: flex;
+  justify-content: center;
+}
+
+
+.app {
+  background: white;
+  width: 400px;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+
+h1 {
+  margin-bottom: 15px;
+}
+
+
+#search {
+  width: 93%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  font-size: 15px;
+}
+
+
+.notes-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+
+.note {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 0 5px rgba(0,0,0,0.05);
+  padding: 10px;
+  text-align: left;
+}
+
+.note h3 {
+  margin: 0 0 8px 0;
+  font-size: 16px;
+}
+
+.note p {
+  margin: 0;
+  color: #555;
+  font-size: 14px;
+}
+
+
+#newNoteBtn {
+  background: #007bff;
+  color: white;
+  border: none;
+  width: 32%;
+  padding: 12px;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+#newNoteBtn:hover {
+  background: #0056b3;
+}
+
+.modal-bg {
+  display: none;
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0,0,0,0.4);
+  justify-content: center;
+  align-items: center;
+}
+
+
+.modal {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  width: 300px;
+}
+
+
+.modal input, .modal textarea {
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+
+.modal button {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.modal button:not(.cancel-btn) {
+  background: #007bff;
+}
+
+.modal .cancel-btn {
+  background: #888;
+  margin-top: 8px;
+}
+
+.note button {
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.2s ease;
+  margin-right: 8px;
+  margin-top: 24px;
+}
+
+
+.edit {
+  background-color: #c2c5ff;  
+  color: white;
+}
+
+.edit:hover {
+  background-color: #7a7fff;   
+  transform: scale(1.05);
+}
+
+.delete {
+  background-color: #f69090;   
+  color: white;
+}
+
+.delete:hover {
+  background-color: #e63939;   
+  transform: scale(1.05);
+}
+
